@@ -17,6 +17,8 @@ const translations = {
     "language.toggle": "Français",
     "language.toggle-label": "Switch language to French",
     "hero.role": "Data & AI Engineer",
+    "hero.intro":
+      "With a background in computer engineering and an Erasmus Mundus master's in AI and computer vision, I enjoy turning complex problems into practical solutions. My experience spans data platforms, machine-learning pipelines, research, and industry.",
     "projects.heading": "Selected Projects",
     "projects.filters.label": "Filter projects",
     "projects.filter.all": "All",
@@ -45,9 +47,46 @@ const translations = {
     "project.retrieval.description":
       "Uses CLIP for image-text retrieval and attribution methods to help explain the results.",
     "experience.heading": "Skills & Experience",
+    "experience.work": "Experience",
+    "experience.ign.role": "R&D Engineer, Data & ML Pipelines",
+    "experience.ign.date": "Feb 2026 – Aug 2026",
+    "experience.ign.organization":
+      "French National Institute of Geographic and Forest Information (IGN) · Paris, France",
+    "experience.ign.pipeline":
+      "Designed reproducible data and ML pipelines for panoramic-image change detection using Python, PyTorch, SLURM, and MLflow.",
+    "experience.ign.result":
+      "Contributed to generating 500,000 synthetic images and improving validation IoU from 20% to 75%.",
+    "experience.hermes.role": "Data & ML Engineer (Work-study)",
+    "experience.hermes.date": "Jul 2022 – Jan 2023",
+    "experience.hermes.pipeline":
+      "Built Python, SQL, PySpark, and Airflow ETL pipelines to structure financial data in PostgreSQL.",
+    "experience.hermes.dashboards":
+      "Created Apache Superset dashboards to make trading indicators easier to explore.",
+    "experience.metodata.role": "Data Engineer (Work-study)",
+    "experience.metodata.date": "Jan 2022 – Jul 2022",
+    "experience.metodata.pipeline":
+      "Built Airflow-orchestrated Python and PySpark pipelines to clean and structure Twitter data for NLP analysis.",
+    "experience.skills": "Skills",
+    "skill.platforms": "Data Platforms",
+    "skill.engineering": "Data Engineering",
+    "skill.programming": "Programming & SQL",
+    "skill.quality": "Data Quality",
+    "skill.quality.tools":
+      "dbt tests, CDC, SCD, deduplication, validation, idempotence",
+    "skill.cloud": "Cloud",
+    "skill.devops": "DevOps & Infrastructure",
+    "skill.ai": "AI & Machine Learning",
+    "experience.education": "Education",
+    "education.masters.degree":
+      "MSc in AI for Image Processing and Computer Vision",
+    "education.masters.school":
+      "University of Bordeaux · Erasmus Mundus IPCV",
+    "education.masters.award": "Erasmus Mundus scholarship",
+    "education.bachelors.degree": "BSc in Computer Engineering",
     "beyond.heading": "Beyond Work",
     "beyond.description": "Painting, cycling, books, and cats.",
     "contact.heading": "Contact",
+    "contact.email": "Email",
   },
   fr: {
     "meta.description":
@@ -63,6 +102,8 @@ const translations = {
     "language.toggle": "English",
     "language.toggle-label": "Passer en anglais",
     "hero.role": "Ingénierie des données et de l’IA",
+    "hero.intro":
+      "Formée en génie informatique et diplômée d’un master Erasmus Mundus en IA et vision par ordinateur, j’aime transformer des problèmes complexes en solutions concrètes. Mon expérience couvre les plateformes de données, les pipelines de machine learning, la recherche et l’entreprise.",
     "projects.heading": "Projets sélectionnés",
     "projects.filters.label": "Filtrer les projets",
     "projects.filter.all": "Tous",
@@ -91,9 +132,46 @@ const translations = {
     "project.retrieval.description":
       "Utilise CLIP pour rechercher entre images et textes, et des méthodes d’attribution pour aider à expliquer les résultats.",
     "experience.heading": "Compétences et expérience",
+    "experience.work": "Expérience",
+    "experience.ign.role": "Ingénieure R&D, pipelines de données et de ML",
+    "experience.ign.date": "févr. 2026 – août 2026",
+    "experience.ign.organization":
+      "Institut national de l’information géographique et forestière (IGN) · Paris, France",
+    "experience.ign.pipeline":
+      "Conception de pipelines de données et de ML reproductibles pour détecter les changements dans des images panoramiques, avec Python, PyTorch, SLURM et MLflow.",
+    "experience.ign.result":
+      "Contribution à la génération de 500 000 images synthétiques et à la progression de l’IoU de validation de 20 % à 75 %.",
+    "experience.hermes.role": "Ingénieure Data & ML (alternance)",
+    "experience.hermes.date": "juil. 2022 – janv. 2023",
+    "experience.hermes.pipeline":
+      "Développement de pipelines ETL en Python, SQL, PySpark et Airflow pour structurer des données financières dans PostgreSQL.",
+    "experience.hermes.dashboards":
+      "Création de tableaux de bord Apache Superset pour faciliter l’exploration des indicateurs de trading.",
+    "experience.metodata.role": "Ingénieure Data (alternance)",
+    "experience.metodata.date": "janv. 2022 – juil. 2022",
+    "experience.metodata.pipeline":
+      "Création de pipelines Python et PySpark orchestrés par Airflow pour nettoyer et structurer des données Twitter en vue d’analyses NLP.",
+    "experience.skills": "Compétences",
+    "skill.platforms": "Plateformes de données",
+    "skill.engineering": "Ingénierie des données",
+    "skill.programming": "Programmation et SQL",
+    "skill.quality": "Qualité des données",
+    "skill.quality.tools":
+      "Tests dbt, CDC, SCD, déduplication, validation, idempotence",
+    "skill.cloud": "Cloud",
+    "skill.devops": "DevOps et infrastructure",
+    "skill.ai": "IA et apprentissage automatique",
+    "experience.education": "Formation",
+    "education.masters.degree":
+      "Master en IA pour le traitement d’images et la vision par ordinateur",
+    "education.masters.school":
+      "Université de Bordeaux · Erasmus Mundus IPCV",
+    "education.masters.award": "Bourse Erasmus Mundus",
+    "education.bachelors.degree": "Licence en génie informatique",
     "beyond.heading": "En dehors du travail",
     "beyond.description": "Peinture, cyclisme, lecture et chats.",
     "contact.heading": "Contact",
+    "contact.email": "E-mail",
   },
 };
 

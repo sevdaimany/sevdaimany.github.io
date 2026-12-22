@@ -153,12 +153,99 @@ p {
   letter-spacing: 0.01em;
 }
 
+.hero .hero-intro {
+  max-width: 48rem;
+  margin-top: 1.5rem;
+  color: var(--color-muted);
+  font-size: clamp(1rem, 1.7vw, 1.15rem);
+}
+
 .site-main h2 {
   margin-bottom: 1rem;
   font-size: clamp(1.65rem, 3vw, 2.25rem);
   font-weight: 600;
   letter-spacing: -0.04em;
   line-height: 1.2;
+}
+
+.section-subheading {
+  margin: 2.5rem 0 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.experience-list,
+.education-list {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.experience-entry,
+.education-entry {
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.experience-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.experience-heading h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.experience-date {
+  flex: 0 0 auto;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.experience-meta {
+  margin: 0.2rem 0 0.65rem;
+  color: var(--color-accent-dark);
+  font-size: 0.92rem;
+}
+
+.experience-entry ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--color-muted);
+}
+
+.education-entry > p:last-child {
+  margin: 0.55rem 0 0;
+  color: var(--color-muted);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.skill-group {
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.7rem;
+  background: var(--color-surface);
+}
+
+.skill-group h4 {
+  margin: 0 0 0.35rem;
+  font-size: 0.98rem;
+  font-weight: 650;
+}
+
+.skill-group p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.92rem;
 }
 
 .project-filters {
@@ -251,6 +338,7 @@ p {
 
 #contact a {
   display: inline-block;
+  margin: 0 0.4rem 0.5rem 0;
   padding: 0.55rem 1rem;
   border: 1px solid var(--color-border);
   border-radius: 999px;
@@ -284,6 +372,16 @@ p {
 
   .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
   }
 }
 
