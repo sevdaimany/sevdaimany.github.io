@@ -9,6 +9,7 @@
     >
     <title>Sevda Imany | Data &amp; AI Engineer</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -31,6 +32,56 @@
 
       <section id="projects" aria-labelledby="projects-heading">
         <h2 id="projects-heading">Selected Projects</h2>
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="project-filter" type="button" data-project-filter="all" aria-pressed="true">All</button>
+          <button class="project-filter" type="button" data-project-filter="data-engineering" aria-pressed="false">Data Engineering</button>
+          <button class="project-filter" type="button" data-project-filter="ai-cv" aria-pressed="false">AI &amp; Computer Vision</button>
+        </div>
+        <p class="project-count" data-project-count aria-live="polite">Showing 7 of 7 projects.</p>
+        <div class="project-grid">
+          <article class="project-card" data-project-card data-category="data-engineering">
+            <p class="project-category">Data Engineering</p>
+            <h3>Healthcare Data Quality Platform</h3>
+            <p>A Snowflake healthcare analytics pipeline with GCS ingestion, a Snowpark quality gate, dbt models, and Terraform infrastructure.</p>
+            <a href="https://github.com/sevdaimany/Healthcare-Data-Quality-Platform">View on GitHub</a>
+          </article>
+          <article class="project-card" data-project-card data-category="data-engineering">
+            <p class="project-category">Data Engineering</p>
+            <h3>Flight Bookings Data Platform</h3>
+            <p>A Databricks and PySpark pipeline using Delta Lake, dbt, medallion architecture, incremental ingestion, and CDC.</p>
+            <a href="https://github.com/sevdaimany/flight-bookings-data-platform">View on GitHub</a>
+          </article>
+          <article class="project-card" data-project-card data-category="data-engineering">
+            <p class="project-category">Data Engineering</p>
+            <h3>Spark / Airflow Medallion ETL</h3>
+            <p>An e-commerce pipeline using Airflow, PySpark, and PostgreSQL, with Bronze, Silver, and Gold layers.</p>
+            <a href="https://github.com/sevdaimany/spark-airflow-medallion-etl">View on GitHub</a>
+          </article>
+          <article class="project-card" data-project-card data-category="data-engineering">
+            <p class="project-category">Data Engineering</p>
+            <h3>PostgreSQL Data Warehouse</h3>
+            <p>A PostgreSQL warehouse with medallion layers, data integration and cleansing, and dimensional modeling.</p>
+            <a href="https://github.com/sevdaimany/postgresql-data-warehouse">View on GitHub</a>
+          </article>
+          <article class="project-card" data-project-card data-category="ai-cv">
+            <p class="project-category">AI &amp; Computer Vision</p>
+            <h3>LoRA Fine-Tuning of ViewDelta</h3>
+            <p>Fine-tunes ViewDelta for text-conditioned scene-change detection in panoramic street-view imagery.</p>
+            <a href="https://github.com/sevdaimany/LoRA-fine-tuning-of-ViewDelta">View on GitHub</a>
+          </article>
+          <article class="project-card" data-project-card data-category="ai-cv">
+            <p class="project-category">AI &amp; Computer Vision</p>
+            <h3>StreetView Synthetic Change Generator</h3>
+            <p>Creates synthetic before-and-after street-view training pairs with geometric augmentation and diffusion-based edits.</p>
+            <a href="https://github.com/sevdaimany/StreetView-Synthetic-Change-Generator">View on GitHub</a>
+          </article>
+          <article class="project-card" data-project-card data-category="ai-cv">
+            <p class="project-category">AI &amp; Computer Vision</p>
+            <h3>Interpretable Cross-Modal Retrieval</h3>
+            <p>Uses CLIP for image-text retrieval and attribution methods to help explain the results.</p>
+            <a href="https://github.com/sevdaimany/Interpretable-Cross-Modal-Retrieval-with-CLIP-and-Explainability">View on GitHub</a>
+          </article>
+        </div>
       </section>
 
       <section id="experience" aria-labelledby="experience-heading">
