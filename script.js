@@ -82,10 +82,17 @@ const translations = {
       "MSc in AI for Image Processing and Computer Vision",
     "education.masters.school":
       "University of Bordeaux · Erasmus Mundus IPCV",
-    "education.masters.award": "Erasmus Mundus scholarship",
+    "education.masters.award": "Full Erasmus Mundus scholarship",
     "education.bachelors.degree": "BSc in Computer Engineering",
+    "education.bachelors.achievement":
+      "Ranked 241st out of 160,000 in the national university entrance examination.",
     "beyond.heading": "Beyond Work",
     "beyond.description": "A few things I enjoy outside of work.",
+    "beyond.community.heading": "Community & Projects",
+    "beyond.community.type": "Erasmus+ Project",
+    "beyond.hack-the-bias.title": "Hack the Bias",
+    "beyond.hack-the-bias.description":
+      "Participant in the Erasmus+ project Hack the Bias.",
     "hobby.photo.placeholder": "Photo coming soon",
     "hobby.caption.placeholder": "Caption to come.",
     "hobby.painting.title": "Painting",
@@ -181,10 +188,17 @@ const translations = {
       "Master en IA pour le traitement d’images et la vision par ordinateur",
     "education.masters.school":
       "Université de Bordeaux · Erasmus Mundus IPCV",
-    "education.masters.award": "Bourse Erasmus Mundus",
+    "education.masters.award": "Bourse complète Erasmus Mundus",
     "education.bachelors.degree": "Licence en génie informatique",
+    "education.bachelors.achievement":
+      "Classée 241e sur 160 000 au concours national d’entrée à l’université.",
     "beyond.heading": "En dehors du travail",
     "beyond.description": "Quelques activités que j’aime en dehors du travail.",
+    "beyond.community.heading": "Engagement et projets",
+    "beyond.community.type": "Projet Erasmus+",
+    "beyond.hack-the-bias.title": "Hack the Bias",
+    "beyond.hack-the-bias.description":
+      "Participation au projet Erasmus+ Hack the Bias.",
     "hobby.photo.placeholder": "Photo à venir",
     "hobby.caption.placeholder": "Légende à venir.",
     "hobby.painting.title": "Peinture",
