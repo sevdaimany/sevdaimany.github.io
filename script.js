@@ -82,7 +82,8 @@ const translations = {
       "MSc in AI for Image Processing and Computer Vision",
     "education.masters.school":
       "University of Bordeaux · Erasmus Mundus IPCV",
-    "education.masters.award": "Full Erasmus Mundus scholarship",
+    "education.masters.award":
+      "Full Erasmus Mundus scholarship (approximately €50,000)",
     "education.bachelors.degree": "BSc in Computer Engineering",
     "education.bachelors.achievement":
       "Ranked 241st out of 160,000 in the national university entrance examination.",
@@ -188,7 +189,8 @@ const translations = {
       "Master en IA pour le traitement d’images et la vision par ordinateur",
     "education.masters.school":
       "Université de Bordeaux · Erasmus Mundus IPCV",
-    "education.masters.award": "Bourse complète Erasmus Mundus",
+    "education.masters.award":
+      "Bourse complète Erasmus Mundus (environ 50 000 €)",
     "education.bachelors.degree": "Licence en génie informatique",
     "education.bachelors.achievement":
       "Classée 241e sur 160 000 au concours national d’entrée à l’université.",
