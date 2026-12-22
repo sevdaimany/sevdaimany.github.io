@@ -74,6 +74,7 @@ const translations = {
     "skill.quality.tools":
       "dbt tests, CDC, SCD, deduplication, validation, idempotence",
     "skill.cloud": "Cloud",
+    "skill.cloud.tools": "GCP (BigQuery, Cloud Storage), AWS fundamentals",
     "skill.devops": "DevOps & Infrastructure",
     "skill.ai": "AI & Machine Learning",
     "experience.education": "Education",
@@ -84,7 +85,17 @@ const translations = {
     "education.masters.award": "Erasmus Mundus scholarship",
     "education.bachelors.degree": "BSc in Computer Engineering",
     "beyond.heading": "Beyond Work",
-    "beyond.description": "Painting, cycling, books, and cats.",
+    "beyond.description": "A few things I enjoy outside of work.",
+    "hobby.photo.placeholder": "Photo coming soon",
+    "hobby.caption.placeholder": "Caption to come.",
+    "hobby.painting.title": "Painting",
+    "hobby.painting.placeholder": "Painting photo placeholder",
+    "hobby.cycling.title": "Cycling",
+    "hobby.cycling.placeholder": "Cycling photo placeholder",
+    "hobby.books.title": "Books",
+    "hobby.books.placeholder": "Books photo placeholder",
+    "hobby.cats.title": "Cats",
+    "hobby.cats.placeholder": "Cats photo placeholder",
     "contact.heading": "Contact",
     "contact.email": "Email",
   },
@@ -103,7 +114,7 @@ const translations = {
     "language.toggle-label": "Passer en anglais",
     "hero.role": "Ingénierie des données et de l’IA",
     "hero.intro":
-      "Formée en génie informatique et diplômée d’un master Erasmus Mundus en IA et vision par ordinateur, j’aime transformer des problèmes complexes en solutions concrètes. Mon expérience couvre les plateformes de données, les pipelines de machine learning, la recherche et l’entreprise.",
+      "Formée en génie informatique et diplômée d’un master Erasmus Mundus en IA et vision par ordinateur, j’aime transformer des problèmes complexes en solutions concrètes. Mon expérience couvre les plateformes de données, les pipelines d’apprentissage automatique, la recherche et l’entreprise.",
     "projects.heading": "Projets sélectionnés",
     "projects.filters.label": "Filtrer les projets",
     "projects.filter.all": "Tous",
@@ -133,7 +144,8 @@ const translations = {
       "Utilise CLIP pour rechercher entre images et textes, et des méthodes d’attribution pour aider à expliquer les résultats.",
     "experience.heading": "Compétences et expérience",
     "experience.work": "Expérience",
-    "experience.ign.role": "Ingénieure R&D, pipelines de données et de ML",
+    "experience.ign.role":
+      "Ingénieure R&D, pipelines de données et d’apprentissage automatique",
     "experience.ign.date": "févr. 2026 – août 2026",
     "experience.ign.organization":
       "Institut national de l’information géographique et forestière (IGN) · Paris, France",
@@ -141,13 +153,14 @@ const translations = {
       "Conception de pipelines de données et de ML reproductibles pour détecter les changements dans des images panoramiques, avec Python, PyTorch, SLURM et MLflow.",
     "experience.ign.result":
       "Contribution à la génération de 500 000 images synthétiques et à la progression de l’IoU de validation de 20 % à 75 %.",
-    "experience.hermes.role": "Ingénieure Data & ML (alternance)",
+    "experience.hermes.role":
+      "Ingénieure en données et en apprentissage automatique (alternance)",
     "experience.hermes.date": "juil. 2022 – janv. 2023",
     "experience.hermes.pipeline":
       "Développement de pipelines ETL en Python, SQL, PySpark et Airflow pour structurer des données financières dans PostgreSQL.",
     "experience.hermes.dashboards":
       "Création de tableaux de bord Apache Superset pour faciliter l’exploration des indicateurs de trading.",
-    "experience.metodata.role": "Ingénieure Data (alternance)",
+    "experience.metodata.role": "Ingénieure en données (alternance)",
     "experience.metodata.date": "janv. 2022 – juil. 2022",
     "experience.metodata.pipeline":
       "Création de pipelines Python et PySpark orchestrés par Airflow pour nettoyer et structurer des données Twitter en vue d’analyses NLP.",
@@ -159,6 +172,8 @@ const translations = {
     "skill.quality.tools":
       "Tests dbt, CDC, SCD, déduplication, validation, idempotence",
     "skill.cloud": "Cloud",
+    "skill.cloud.tools":
+      "GCP (BigQuery, Cloud Storage), notions de base sur AWS",
     "skill.devops": "DevOps et infrastructure",
     "skill.ai": "IA et apprentissage automatique",
     "experience.education": "Formation",
@@ -169,7 +184,17 @@ const translations = {
     "education.masters.award": "Bourse Erasmus Mundus",
     "education.bachelors.degree": "Licence en génie informatique",
     "beyond.heading": "En dehors du travail",
-    "beyond.description": "Peinture, cyclisme, lecture et chats.",
+    "beyond.description": "Quelques activités que j’aime en dehors du travail.",
+    "hobby.photo.placeholder": "Photo à venir",
+    "hobby.caption.placeholder": "Légende à venir.",
+    "hobby.painting.title": "Peinture",
+    "hobby.painting.placeholder": "Emplacement de la photo de peinture",
+    "hobby.cycling.title": "Cyclisme",
+    "hobby.cycling.placeholder": "Emplacement de la photo de cyclisme",
+    "hobby.books.title": "Livres",
+    "hobby.books.placeholder": "Emplacement de la photo des livres",
+    "hobby.cats.title": "Chats",
+    "hobby.cats.placeholder": "Emplacement de la photo des chats",
     "contact.heading": "Contact",
     "contact.email": "E-mail",
   },
