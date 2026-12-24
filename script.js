@@ -19,7 +19,7 @@ const translations = {
     "hero.role": "Data & AI Engineer",
     "hero.photo.alt": "Portrait of Sevda Imany",
     "hero.intro":
-      "With a background in computer engineering and an Erasmus Mundus master's in AI and computer vision, I enjoy turning complex problems into practical solutions. My experience spans data platforms, machine-learning pipelines, research, and industry.",
+      "With a background in Computer Engineering and an Erasmus Mundus Master's in AI and Computer Vision, I've had the opportunity to work across different fields, research environments, and international teams. I enjoy breaking down complex problems, understanding how different parts of a system fit together, and learning whatever is needed to find a solution. I'm comfortable stepping into unfamiliar areas and bringing together research and engineering perspectives to approach business challenges.",
     "projects.heading": "Selected Projects",
     "projects.filters.label": "Filter projects",
     "projects.filter.all": "All",
@@ -99,6 +99,9 @@ const translations = {
     "hobby.caption.placeholder": "Caption to come.",
     "hobby.painting.title": "Painting",
     "hobby.painting.placeholder": "Painting photo placeholder",
+    "hobby.painting.gallery.label": "Painting gallery",
+    "hobby.painting.description":
+      "I started painting when I was six years old. I used to approach painting more technically, but over the years it has become a hobby that frees my mind from the serious parts of life.",
     "hobby.cycling.title": "Cycling",
     "hobby.cycling.placeholder": "Cycling photo placeholder",
     "hobby.cycling.photo.alt": "Bicycle in Paris",
@@ -147,7 +150,7 @@ const translations = {
     "hero.role": "Ingénierie des données et de l’IA",
     "hero.photo.alt": "Portrait de Sevda Imany",
     "hero.intro":
-      "Formée en génie informatique et diplômée d’un master Erasmus Mundus en IA et vision par ordinateur, j’aime transformer des problèmes complexes en solutions concrètes. Mon expérience couvre les plateformes de données, les pipelines d’apprentissage automatique, la recherche et l’entreprise.",
+      "Issue d’une formation en génie informatique et titulaire d’un master Erasmus Mundus en IA et vision par ordinateur, j’ai eu l’occasion de travailler dans différents domaines, environnements de recherche et équipes internationales. J’aime décomposer des problèmes complexes, comprendre comment les différentes parties d’un système s’articulent et apprendre ce qu’il faut pour trouver une solution. Je suis à l’aise dans des domaines qui me sont inconnus et je sais réunir les perspectives de la recherche et de l’ingénierie pour répondre à des enjeux professionnels.",
     "projects.heading": "Projets sélectionnés",
     "projects.filters.label": "Filtrer les projets",
     "projects.filter.all": "Tous",
@@ -230,6 +233,9 @@ const translations = {
     "hobby.caption.placeholder": "Légende à venir.",
     "hobby.painting.title": "Peinture",
     "hobby.painting.placeholder": "Emplacement de la photo de peinture",
+    "hobby.painting.gallery.label": "Galerie de peintures",
+    "hobby.painting.description":
+      "J’ai commencé à peindre à l’âge de six ans. J’avais auparavant une approche plus technique de la peinture, mais au fil des années, elle est devenue un loisir qui libère mon esprit des aspects sérieux de la vie.",
     "hobby.cycling.title": "Cyclisme",
     "hobby.cycling.placeholder": "Emplacement de la photo de cyclisme",
     "hobby.cycling.photo.alt": "Vélo à Paris",

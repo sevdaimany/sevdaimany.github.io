@@ -358,31 +358,40 @@ p {
 
 .beyond-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
+  gap: 1.25rem;
 }
 
-.beyond-card {
-  min-width: 0;
-  padding: 0.75rem;
+.beyond-row {
+  display: grid;
+  grid-template-columns: minmax(14rem, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: center;
+  padding: clamp(1.25rem, 3vw, 2rem);
   border: 1px solid var(--color-border);
-  border-radius: 0.8rem;
+  border-radius: 0.9rem;
   background: var(--color-surface);
 }
 
-.beyond-card h3 {
+.beyond-copy h3 {
   margin: 0 0 0.75rem;
-  font-size: 1.1rem;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  letter-spacing: -0.025em;
+}
+
+.beyond-copy p,
+.painting-gallery,
+.cats-gallery {
+  color: var(--color-muted);
+}
+
+.painting-gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .painting-gallery,
 .cats-gallery {
   display: grid;
-  gap: 0.5rem;
-}
-
-.painting-gallery {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
 }
 
 .painting-gallery img,
@@ -398,19 +407,16 @@ p {
 }
 
 .beyond-photo {
-  aspect-ratio: 4 / 5;
-  margin-bottom: 0.75rem;
+  aspect-ratio: 16 / 10;
+  max-height: 22rem;
 }
 
-.beyond-card figcaption p,
-.beyond-card > p {
-  margin: 0;
-  color: var(--color-muted);
-  font-size: 0.875rem;
+.beyond-row-media-first {
+  grid-template-columns: minmax(0, 1.28fr) minmax(14rem, 0.72fr);
 }
 
 .beyond-books {
-  grid-column: span 2;
+  grid-template-columns: 1fr;
 }
 
 .book-list {
@@ -548,8 +554,23 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .beyond-books {
-    grid-column: auto;
+  .beyond-row,
+  .beyond-row-media-first {
+    grid-template-columns: 1fr;
+  }
+
+  .beyond-row-media-first .beyond-photo {
+    order: 2;
+  }
+
+  .beyond-row-media-first .beyond-copy {
+    order: 1;
+  }
+
+  .painting-gallery,
+  .cats-gallery,
+  .book-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .experience-heading {
