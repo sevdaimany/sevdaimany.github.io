@@ -124,7 +124,7 @@ const translations = {
       "The story of a dreamer who meets a woman and spends four nights with her. A man who has spent most of his life living in his imagination, in a world built inside his own head, suddenly gets to experience something real. Even if love is brief, even if it doesn't last, perhaps experiencing it once is enough to make life feel more beautiful.",
     "book.les-miserables.title": "Les Misérables — Victor Hugo",
     "book.les-miserables.quote":
-      "“So long as there shall exist, by reason of law and custom, a social condemnation which, in the midst of civilization, artificially creates a hell on earth...”",
+      "“So long as there shall exist, by reason of law and custom, a social condemnation which, in the midst of civilization, artificially creates a hell on earth [...] so long as ignorance and misery remain on earth, books such as this cannot be useless.”",
     "book.orange-tree.title": "My Sweet Orange Tree — José Mauro de Vasconcelos",
     "book.orange-tree.description":
       "A friend gave me this book, and it touched my heart in a way I didn't expect. It tells the simple yet deeply moving story of a five-year-old boy who finds an extraordinary connection with a friend. I grew so attached to the story that I couldn't stop crying when I finished it.",
@@ -258,7 +258,7 @@ const translations = {
       "L’histoire d’un rêveur qui rencontre une jeune femme et passe quatre nuits avec elle. Cet homme, qui a surtout vécu dans son imagination, dans un monde construit dans sa tête, découvre soudain quelque chose de réel. Même si cet amour est bref, même s’il ne dure pas, peut-être suffit-il de l’avoir vécu une fois pour rendre la vie plus belle.",
     "book.les-miserables.title": "Les Misérables — Victor Hugo",
     "book.les-miserables.quote":
-      "« Tant qu’existeront, par le fait des lois et des mœurs, des condamnations sociales créant artificiellement en pleine civilisation des enfers, et compliquant d’une fatalité humaine la destinée divine... il y aura besoin de livres comme celui-ci. »",
+      "« Tant qu’existeront, par le fait des lois et des mœurs, des condamnations sociales qui créent artificiellement des enfers au milieu de la civilisation [...] tant que subsisteront sur terre l’ignorance et la misère, les livres tels que celui-ci ne pourront être inutiles. »",
     "book.orange-tree.title": "Mon bel oranger — José Mauro de Vasconcelos",
     "book.orange-tree.description":
       "Un ami m’a offert ce livre, qui m’a touchée d’une manière inattendue. Il raconte avec simplicité mais avec une grande émotion l’histoire d’un garçon de cinq ans qui noue une relation extraordinaire avec un ami. Je me suis tellement attachée à cette histoire que je n’ai pu m’empêcher de pleurer en arrivant à la fin.",
