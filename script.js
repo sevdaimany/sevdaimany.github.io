@@ -17,6 +17,7 @@ const translations = {
     "language.toggle": "Français",
     "language.toggle-label": "Switch language to French",
     "hero.role": "Data & AI Engineer",
+    "hero.photo.alt": "Portrait of Sevda Imany",
     "hero.intro":
       "With a background in computer engineering and an Erasmus Mundus master's in AI and computer vision, I enjoy turning complex problems into practical solutions. My experience spans data platforms, machine-learning pipelines, research, and industry.",
     "projects.heading": "Selected Projects",
@@ -100,10 +101,33 @@ const translations = {
     "hobby.painting.placeholder": "Painting photo placeholder",
     "hobby.cycling.title": "Cycling",
     "hobby.cycling.placeholder": "Cycling photo placeholder",
+    "hobby.cycling.photo.alt": "Bicycle in Paris",
+    "hobby.cycling.description":
+      "I wish everyone could experience what it feels like to cycle around Paris and see the beauty of the city at your own pace.",
     "hobby.books.title": "Books",
     "hobby.books.placeholder": "Books photo placeholder",
     "hobby.cats.title": "Cats",
     "hobby.cats.placeholder": "Cats photo placeholder",
+    "hobby.painting.photo1.alt": "One of Sevda's paintings",
+    "hobby.painting.photo2.alt": "Another one of Sevda's paintings",
+    "hobby.painting.photo3.alt": "Another one of Sevda's paintings",
+    "hobby.cats.photo1.alt": "Cat",
+    "hobby.cats.photo2.alt": "Cat",
+    "hobby.cats.photo3.alt": "Cat",
+    "hobby.cats.description":
+      "Everyone who knows me knows how much I love cats. I used to have a cat named Limoo, who will always hold a special place in my heart. One of my dreams is to adopt cats who need a little more care, patience, and affection, and give them the safe and loving life they deserve.",
+    "book.white-nights.title": "White Nights — Fyodor Dostoevsky",
+    "book.white-nights.description":
+      "The story of a dreamer who meets a woman and spends four nights with her. A man who has spent most of his life living in his imagination, in a world built inside his own head, suddenly gets to experience something real. Even if love is brief, even if it doesn't last, perhaps experiencing it once is enough to make life feel more beautiful.",
+    "book.les-miserables.title": "Les Misérables — Victor Hugo",
+    "book.les-miserables.quote":
+      "“So long as there shall exist, by reason of law and custom, a social condemnation which, in the midst of civilization, artificially creates a hell on earth...”",
+    "book.orange-tree.title": "My Sweet Orange Tree — José Mauro de Vasconcelos",
+    "book.orange-tree.description":
+      "A friend gave me this book, and it touched my heart in a way I didn't expect. It tells the simple yet deeply moving story of a five-year-old boy who finds an extraordinary connection with a friend. I grew so attached to the story that I couldn't stop crying when I finished it.",
+    "book.existential.title": "Existential Psychotherapy — Irvin D. Yalom",
+    "book.existential.description":
+      "This is not a book you can simply read and move on from. Each chapter deserves hours of reflection. Some truths are difficult to face, but perhaps facing them is part of learning to live more authentically. I believe that understanding the realities of life, even the cruel ones, is better than choosing to remain ignorant of them.",
     "contact.heading": "Contact",
     "contact.email": "Email",
   },
@@ -121,6 +145,7 @@ const translations = {
     "language.toggle": "English",
     "language.toggle-label": "Passer en anglais",
     "hero.role": "Ingénierie des données et de l’IA",
+    "hero.photo.alt": "Portrait de Sevda Imany",
     "hero.intro":
       "Formée en génie informatique et diplômée d’un master Erasmus Mundus en IA et vision par ordinateur, j’aime transformer des problèmes complexes en solutions concrètes. Mon expérience couvre les plateformes de données, les pipelines d’apprentissage automatique, la recherche et l’entreprise.",
     "projects.heading": "Projets sélectionnés",
@@ -207,10 +232,33 @@ const translations = {
     "hobby.painting.placeholder": "Emplacement de la photo de peinture",
     "hobby.cycling.title": "Cyclisme",
     "hobby.cycling.placeholder": "Emplacement de la photo de cyclisme",
+    "hobby.cycling.photo.alt": "Vélo à Paris",
+    "hobby.cycling.description":
+      "J’aimerais que chacun puisse ressentir ce que c’est de parcourir Paris à vélo et découvrir la beauté de la ville à son propre rythme.",
     "hobby.books.title": "Livres",
     "hobby.books.placeholder": "Emplacement de la photo des livres",
     "hobby.cats.title": "Chats",
     "hobby.cats.placeholder": "Emplacement de la photo des chats",
+    "hobby.painting.photo1.alt": "Une des peintures de Sevda",
+    "hobby.painting.photo2.alt": "Une autre peinture de Sevda",
+    "hobby.painting.photo3.alt": "Une autre peinture de Sevda",
+    "hobby.cats.photo1.alt": "Chat",
+    "hobby.cats.photo2.alt": "Chat",
+    "hobby.cats.photo3.alt": "Chat",
+    "hobby.cats.description":
+      "Tous ceux qui me connaissent savent à quel point j’aime les chats. J’avais une chatte appelée Limoo, qui aura toujours une place spéciale dans mon cœur. Un de mes rêves est d’adopter des chats qui ont besoin de davantage de soins, de patience et d’affection, et de leur offrir la vie sûre et aimante qu’ils méritent.",
+    "book.white-nights.title": "Les Nuits blanches — Fiodor Dostoïevski",
+    "book.white-nights.description":
+      "L’histoire d’un rêveur qui rencontre une jeune femme et passe quatre nuits avec elle. Cet homme, qui a surtout vécu dans son imagination, dans un monde construit dans sa tête, découvre soudain quelque chose de réel. Même si cet amour est bref, même s’il ne dure pas, peut-être suffit-il de l’avoir vécu une fois pour rendre la vie plus belle.",
+    "book.les-miserables.title": "Les Misérables — Victor Hugo",
+    "book.les-miserables.quote":
+      "« Tant qu’existeront, par le fait des lois et des mœurs, des condamnations sociales créant artificiellement en pleine civilisation des enfers, et compliquant d’une fatalité humaine la destinée divine... il y aura besoin de livres comme celui-ci. »",
+    "book.orange-tree.title": "Mon bel oranger — José Mauro de Vasconcelos",
+    "book.orange-tree.description":
+      "Un ami m’a offert ce livre, qui m’a touchée d’une manière inattendue. Il raconte avec simplicité mais avec une grande émotion l’histoire d’un garçon de cinq ans qui noue une relation extraordinaire avec un ami. Je me suis tellement attachée à cette histoire que je n’ai pu m’empêcher de pleurer en arrivant à la fin.",
+    "book.existential.title": "Psychothérapie existentielle — Irvin D. Yalom",
+    "book.existential.description":
+      "Ce n’est pas un livre que l’on peut simplement lire puis oublier. Chaque chapitre mérite des heures de réflexion. Certaines vérités sont difficiles à affronter, mais peut-être que les affronter fait partie de l’apprentissage d’une vie plus authentique. Je crois qu’il vaut mieux comprendre les réalités de la vie, même les plus cruelles, que rester volontairement ignorant.",
     "contact.heading": "Contact",
     "contact.email": "E-mail",
   },
@@ -254,6 +302,13 @@ function setLanguage(language) {
     element.setAttribute(
       "content",
       copy[element.dataset.i18nContent],
+    );
+  }
+
+  for (const element of document.querySelectorAll("[data-i18n-alt]")) {
+    element.setAttribute(
+      "alt",
+      copy[element.dataset.i18nAlt],
     );
   }
 

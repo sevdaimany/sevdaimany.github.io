@@ -125,11 +125,11 @@ a:hover {
 }
 
 .site-main .hero {
-  display: flex;
+  display: grid;
   min-height: min(58vh, 38rem);
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, 22rem);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
 }
 
 h1,
@@ -346,49 +346,125 @@ p {
   color: var(--color-muted);
 }
 
-.hobby-grid {
+.hero-photo {
+  width: 100%;
+  max-height: 31rem;
+  aspect-ratio: 4 / 5;
+  border-radius: 0.9rem;
+  object-fit: cover;
+  object-position: center 22%;
+  box-shadow: 0 1.25rem 3rem rgb(37 44 41 / 10%);
+}
+
+.beyond-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
 }
 
-.hobby-card {
+.beyond-card {
   min-width: 0;
-  margin: 0;
   padding: 0.75rem;
   border: 1px solid var(--color-border);
   border-radius: 0.8rem;
   background: var(--color-surface);
 }
 
-.hobby-placeholder {
+.beyond-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.painting-gallery,
+.cats-gallery {
   display: grid;
-  aspect-ratio: 4 / 3;
-  place-items: center;
-  padding: 0.75rem;
+  gap: 0.5rem;
+}
+
+.painting-gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.painting-gallery img,
+.cats-gallery img,
+.beyond-photo {
+  width: 100%;
   border-radius: 0.5rem;
-  background:
-    linear-gradient(135deg, rgb(84 117 101 / 12%), rgb(84 117 101 / 3%)),
-    var(--color-page);
-  color: var(--color-accent-dark);
-  font-size: 0.9rem;
-  font-weight: 600;
-  text-align: center;
+  object-fit: cover;
 }
 
-.hobby-card figcaption {
-  padding: 0.8rem 0.25rem 0.25rem;
+.painting-gallery img {
+  aspect-ratio: 3 / 4;
 }
 
-.hobby-card h3 {
-  margin: 0 0 0.2rem;
-  font-size: 1rem;
+.beyond-photo {
+  aspect-ratio: 4 / 5;
+  margin-bottom: 0.75rem;
 }
 
-.hobby-card figcaption p {
-  margin-bottom: 0;
+.beyond-card figcaption p,
+.beyond-card > p {
+  margin: 0;
   color: var(--color-muted);
   font-size: 0.875rem;
+}
+
+.beyond-books {
+  grid-column: span 2;
+}
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.book-entry {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.book-entry:nth-last-child(-n + 2) {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.book-entry img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: 0.25rem;
+  object-fit: cover;
+}
+
+.book-entry h4 {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.book-entry p,
+.book-entry blockquote {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.book-entry blockquote {
+  font-style: italic;
+}
+
+.cats-gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 0.75rem;
+}
+
+.cats-gallery img {
+  aspect-ratio: 3 / 4;
 }
 
 .community-project {
@@ -429,6 +505,14 @@ p {
 }
 
 @media (max-width: 42rem) {
+  .site-main .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-photo {
+    max-width: 19rem;
+  }
+
   .site-nav {
     min-height: 0;
     flex-wrap: wrap;
@@ -460,8 +544,12 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .hobby-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .beyond-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .beyond-books {
+    grid-column: auto;
   }
 
   .experience-heading {
@@ -472,7 +560,8 @@ p {
 }
 
 @media (max-width: 28rem) {
-  .hobby-grid {
+  .beyond-grid,
+  .book-list {
     grid-template-columns: 1fr;
   }
 }

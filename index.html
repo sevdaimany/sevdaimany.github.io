@@ -28,9 +28,12 @@
 
     <main class="site-main" id="main">
       <section class="hero" id="about" aria-labelledby="about-heading">
-        <h1 id="about-heading">Sevda Imany</h1>
-        <p data-i18n="hero.role">Data &amp; AI Engineer</p>
-        <p class="hero-intro" data-i18n="hero.intro">With a background in computer engineering and an Erasmus Mundus master's in AI and computer vision, I enjoy turning complex problems into practical solutions. My experience spans data platforms, machine-learning pipelines, research, and industry.</p>
+        <div class="hero-copy">
+          <h1 id="about-heading">Sevda Imany</h1>
+          <p data-i18n="hero.role">Data &amp; AI Engineer</p>
+          <p class="hero-intro" data-i18n="hero.intro">With a background in computer engineering and an Erasmus Mundus master's in AI and computer vision, I enjoy turning complex problems into practical solutions. My experience spans data platforms, machine-learning pipelines, research, and industry.</p>
+        </div>
+        <img class="hero-photo" src="pictures/profile.jpg" alt="Portrait of Sevda Imany" data-i18n-alt="hero.photo.alt">
       </section>
 
       <section id="projects" aria-labelledby="projects-heading">
@@ -185,43 +188,67 @@
       <section id="beyond-work" aria-labelledby="beyond-work-heading">
         <h2 id="beyond-work-heading" data-i18n="beyond.heading">Beyond Work</h2>
         <p class="hobby-intro" data-i18n="beyond.description">A few things I enjoy outside of work.</p>
-        <div class="hobby-grid">
-          <figure class="hobby-card">
-            <div class="hobby-placeholder" role="img" aria-label="Painting photo placeholder" data-i18n-aria-label="hobby.painting.placeholder">
-              <span data-i18n="hobby.photo.placeholder">Photo coming soon</span>
+        <div class="beyond-grid">
+          <article class="beyond-card">
+            <h3 data-i18n="hobby.painting.title">Painting</h3>
+            <div class="painting-gallery">
+              <img src="pictures/painting1.jpg" alt="One of Sevda's paintings" data-i18n-alt="hobby.painting.photo1.alt" loading="lazy">
+              <img src="pictures/paiting2.jpg" alt="One of Sevda's paintings" data-i18n-alt="hobby.painting.photo2.alt" loading="lazy">
+              <img src="pictures/painting3.jpg" alt="One of Sevda's paintings" data-i18n-alt="hobby.painting.photo3.alt" loading="lazy">
             </div>
+          </article>
+
+          <article class="beyond-card">
+            <h3 data-i18n="hobby.cycling.title">Cycling</h3>
+            <img class="beyond-photo" src="pictures/bike.jpg" alt="Bicycle in Paris" data-i18n-alt="hobby.cycling.photo.alt" loading="lazy">
             <figcaption>
-              <h3 data-i18n="hobby.painting.title">Painting</h3>
-              <p data-i18n="hobby.caption.placeholder">Caption to come.</p>
+              <p data-i18n="hobby.cycling.description">I wish everyone could experience what it feels like to cycle around Paris and see the beauty of the city at your own pace.</p>
             </figcaption>
-          </figure>
-          <figure class="hobby-card">
-            <div class="hobby-placeholder" role="img" aria-label="Cycling photo placeholder" data-i18n-aria-label="hobby.cycling.placeholder">
-              <span data-i18n="hobby.photo.placeholder">Photo coming soon</span>
+          </article>
+
+          <article class="beyond-card beyond-books">
+            <h3 data-i18n="hobby.books.title">Books</h3>
+            <div class="book-list">
+              <article class="book-entry">
+                <img src="pictures/White_Nights-Fyodor_Dostoevsky-lg.png" alt="White Nights book cover" loading="lazy">
+                <div>
+                  <h4 data-i18n="book.white-nights.title">White Nights — Fyodor Dostoevsky</h4>
+                  <p data-i18n="book.white-nights.description">The story of a dreamer who meets a woman and spends four nights with her. A man who has spent most of his life living in his imagination, in a world built inside his own head, suddenly gets to experience something real. Even if love is brief, even if it doesn't last, perhaps experiencing it once is enough to make life feel more beautiful.</p>
+                </div>
+              </article>
+              <article class="book-entry">
+                <img src="pictures/Les Misérables.jpg" alt="Les Misérables book cover" loading="lazy">
+                <div>
+                  <h4 data-i18n="book.les-miserables.title">Les Misérables — Victor Hugo</h4>
+                  <blockquote data-i18n="book.les-miserables.quote">“So long as there shall exist, by reason of law and custom, a social condemnation which, in the midst of civilization, artificially creates a hell on earth...”</blockquote>
+                </div>
+              </article>
+              <article class="book-entry">
+                <img src="pictures/My_Sweet_Orange_Tree_2012_poster.jpg" alt="My Sweet Orange Tree book cover" loading="lazy">
+                <div>
+                  <h4 data-i18n="book.orange-tree.title">My Sweet Orange Tree — José Mauro de Vasconcelos</h4>
+                  <p data-i18n="book.orange-tree.description">A friend gave me this book, and it touched my heart in a way I didn't expect. It tells the simple yet deeply moving story of a five-year-old boy who finds an extraordinary connection with a friend. I grew so attached to the story that I couldn't stop crying when I finished it.</p>
+                </div>
+              </article>
+              <article class="book-entry">
+                <img src="pictures/Existential-psychotherapy-Irvin-D.-Yalom.jpg" alt="Existential Psychotherapy book cover" loading="lazy">
+                <div>
+                  <h4 data-i18n="book.existential.title">Existential Psychotherapy — Irvin D. Yalom</h4>
+                  <p data-i18n="book.existential.description">This is not a book you can simply read and move on from. Each chapter deserves hours of reflection. Some truths are difficult to face, but perhaps facing them is part of learning to live more authentically. I believe that understanding the realities of life, even the cruel ones, is better than choosing to remain ignorant of them.</p>
+                </div>
+              </article>
             </div>
-            <figcaption>
-              <h3 data-i18n="hobby.cycling.title">Cycling</h3>
-              <p data-i18n="hobby.caption.placeholder">Caption to come.</p>
-            </figcaption>
-          </figure>
-          <figure class="hobby-card">
-            <div class="hobby-placeholder" role="img" aria-label="Books photo placeholder" data-i18n-aria-label="hobby.books.placeholder">
-              <span data-i18n="hobby.photo.placeholder">Photo coming soon</span>
+          </article>
+
+          <article class="beyond-card">
+            <h3 data-i18n="hobby.cats.title">Cats</h3>
+            <div class="cats-gallery">
+              <img src="pictures/cat1.jpg" alt="Cat" data-i18n-alt="hobby.cats.photo1.alt" loading="lazy">
+              <img src="pictures/cat2.jpg" alt="Cat" data-i18n-alt="hobby.cats.photo2.alt" loading="lazy">
+              <img src="pictures/cat3.jpg" alt="Cat" data-i18n-alt="hobby.cats.photo3.alt" loading="lazy">
             </div>
-            <figcaption>
-              <h3 data-i18n="hobby.books.title">Books</h3>
-              <p data-i18n="hobby.caption.placeholder">Caption to come.</p>
-            </figcaption>
-          </figure>
-          <figure class="hobby-card">
-            <div class="hobby-placeholder" role="img" aria-label="Cats photo placeholder" data-i18n-aria-label="hobby.cats.placeholder">
-              <span data-i18n="hobby.photo.placeholder">Photo coming soon</span>
-            </div>
-            <figcaption>
-              <h3 data-i18n="hobby.cats.title">Cats</h3>
-              <p data-i18n="hobby.caption.placeholder">Caption to come.</p>
-            </figcaption>
-          </figure>
+            <p data-i18n="hobby.cats.description">Everyone who knows me knows how much I love cats. I used to have a cat named Limoo, who will always hold a special place in my heart. One of my dreams is to adopt cats who need a little more care, patience, and affection, and give them the safe and loving life they deserve.</p>
+          </article>
         </div>
         <h3 class="section-subheading" data-i18n="beyond.community.heading">Community &amp; Projects</h3>
         <article class="community-project" aria-labelledby="hack-the-bias-heading">
