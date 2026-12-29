@@ -93,8 +93,10 @@ const translations = {
     "beyond.community.heading": "Community & Projects",
     "beyond.community.type": "Erasmus+ Project",
     "beyond.hack-the-bias.title": "Hack the Bias",
+    "beyond.hack-the-bias.photo.alt":
+      "Participants of the Hack the Bias Erasmus+ project in Ravenna",
     "beyond.hack-the-bias.description":
-      "Participant in the Erasmus+ project Hack the Bias.",
+      "I joined 30 young participants from Italy, France, Romania, and Türkiye in Ravenna, Italy, for the Erasmus+ project Hack the Bias. The experience encouraged me to recognise how my own background and assumptions shape my judgments, and to challenge biases and stereotypes through open conversations across cultures.",
     "hobby.photo.placeholder": "Photo coming soon",
     "hobby.caption.placeholder": "Caption to come.",
     "hobby.painting.title": "Painting",
@@ -227,8 +229,10 @@ const translations = {
     "beyond.community.heading": "Engagement et projets",
     "beyond.community.type": "Projet Erasmus+",
     "beyond.hack-the-bias.title": "Hack the Bias",
+    "beyond.hack-the-bias.photo.alt":
+      "Participants du projet Erasmus+ Hack the Bias à Ravenne",
     "beyond.hack-the-bias.description":
-      "Participation au projet Erasmus+ Hack the Bias.",
+      "J’ai participé à Ravenne, en Italie, au projet Erasmus+ Hack the Bias avec 30 jeunes venus d’Italie, de France, de Roumanie et de Türkiye. Cette expérience m’a appris à reconnaître comment mon propre parcours et mes hypothèses influencent mes jugements, et à remettre en question les biais et les stéréotypes à travers des échanges ouverts entre cultures.",
     "hobby.photo.placeholder": "Photo à venir",
     "hobby.caption.placeholder": "Légende à venir.",
     "hobby.painting.title": "Peinture",
